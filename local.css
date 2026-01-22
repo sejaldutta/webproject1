@@ -1,0 +1,23 @@
+body{
+    background-color: black;
+    color:white;
+}
+.container{
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#local{
+    font-size: 20px;
+}
+#time{
+    font-size: 35px;
+    background-color: orange;
+    /* height: 40px;
+    width: 100px; */
+    padding: 5px 20px;
+    margin-top:10px;
+    border-radius: 10px;
+}
